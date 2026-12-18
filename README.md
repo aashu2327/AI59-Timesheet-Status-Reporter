@@ -159,17 +159,25 @@ The improved prompt:
 The test log records the actual testing outcomes. Untested cases are clearly identified rather than reported as successful.
 
 ## GitHub and Deployment
-The project is intended to be uploaded to a personal GitHub repository.
 
-For Streamlit Community Cloud deployment:
-1. Connect the GitHub repository.
-2. Select `app.py` as the main application file.
-3. Add `GROQ_API_KEY` in the app's Secrets settings.
-4. Deploy the application.
-5. Add the live application URL to this README after deployment.
+### GitHub Repository
+[View the AI-59 Project Repository](https://github.com/aashu2327/AI59-Timesheet-Status-Reporter)
+
+### Live Streamlit Application
+[Open the Project Timesheet Status Reporter](https://ai59-timesheet-status-reporter-mnh79diuzcrwnbrkatocmh.streamlit.app/)
+
+The application is deployed using Streamlit Community Cloud.
+
+### Deployment Details
+- Platform: Streamlit Community Cloud
+- Main file: `app.py`
+- Branch: `main`
+- AI provider: Groq API
+- Model: `openai/gpt-oss-120b`
+
+The Groq API key is configured securely through Streamlit Community Cloud Secrets.
 
 Never commit `.env` or a real API key to GitHub.
-
 ## Technologies Used
 - Python
 - Streamlit
