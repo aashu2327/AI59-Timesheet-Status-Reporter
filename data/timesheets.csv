@@ -1,0 +1,221 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS0001,EMP115,Website Revamp,Requirements discussion and planning,2026-11-18,24,180
+TS0002,EMP123,Zero Budget Pilot,Requirements discussion and planning,2026-12-13,6,0
+TS0003,EMP113,Customer Portal,Validated API response,2026-11-16,9,200
+TS0004,EMP124,Customer Portal,Prepared weekly progress notes,2026-11-25,4,200
+TS0005,EMP117,CRM Migration,Designed dashboard wireframes,2026-12-07,4,150
+TS0006,EMP102,Website Revamp,Updated project documentation,2026-11-27,14,180
+TS0007,EMP107,CRM Migration,Improved page loading performance,2026-11-18,2,150
+TS0008,EMP103,Website Revamp,Prepared test cases,2026-12-04,13,180
+TS0009,EMP119,CRM Migration,Improved page loading performance,2026-11-18,14,150
+TS0010,EMP119,Customer Portal,Reviewed user feedback,2026-11-19,7,200
+TS0011,EMP115,Data Dashboard,Prepared test cases,2026-11-16,3,120
+TS0012,EMP111,Customer Portal,Reviewed database migration,2026-12-02,5,200
+TS0013,EMP120,Data Dashboard,Improved page loading performance,2026-12-09,6,120
+TS0014,EMP121,Mobile App,Prepared weekly progress notes,2026-12-10,2,240
+TS0015,EMP117,Data Dashboard,Updated project documentation,2026-12-05,9,120
+TS0016,EMP118,CRM Migration,Reviewed user feedback,2026-11-27,4,150
+TS0017,EMP108,Data Dashboard,Tested report export,2026-12-03,5,120
+TS0018,EMP120,Data Dashboard,Developed login page,2026-11-23,10,120
+TS0019,EMP117,Mobile App,Updated project documentation,2026-12-06,14,240
+TS0020,EMP112,Customer Portal,Requirements discussion and planning,2026-12-10,2,200
+TS0021,EMP119,CRM Migration,Developed login page,2026-12-06,7,150
+TS0022,EMP115,Website Revamp,Designed dashboard wireframes,2026-11-16,13,180
+TS0023,EMP102,Mobile App,Developed login page,2026-12-04,8,240
+TS0024,EMP124,Data Dashboard,Updated project documentation,2026-11-20,6,120
+TS0025,EMP121,Customer Portal,Improved page loading performance,2026-11-26,7,200
+TS0026,EMP103,Website Revamp,Prepared test cases,2026-12-11,6,180
+TS0027,EMP116,Data Dashboard,Reviewed user feedback,2026-12-09,3,120
+TS0028,EMP120,Mobile App,Designed dashboard wireframes,2026-11-23,9,240
+TS0029,EMP114,Website Revamp,Improved page loading performance,2026-12-12,7,180
+TS0030,EMP104,CRM Migration,Updated project documentation,2026-11-16,5,150
+TS0031,EMP102,Website Revamp,Updated project documentation,2026-11-23,13,180
+TS0032,EMP114,CRM Migration,Requirements discussion and planning,2026-11-29,7,150
+TS0033,EMP101,Customer Portal,Fixed navigation issue,2026-12-08,5,200
+TS0034,EMP105,Website Revamp,Prepared test cases,2026-11-16,6,180
+TS0035,EMP108,Customer Portal,Reviewed user feedback,2026-12-11,4,200
+TS0036,EMP121,Website Revamp,Reviewed user feedback,2026-12-10,3,180
+TS0037,EMP120,Customer Portal,Reviewed database migration,2026-12-07,10,200
+TS0038,EMP106,CRM Migration,Improved page loading performance,2026-11-17,5,150
+TS0039,EMP119,Data Dashboard,Reviewed user feedback,2026-12-06,3,120
+TS0040,EMP116,CRM Migration,Improved page loading performance,2026-12-07,14,150
+TS0041,EMP105,Website Revamp,Fixed navigation issue,2026-11-30,9,180
+TS0042,EMP114,Website Revamp,Reviewed user feedback,2026-11-22,14,180
+TS0043,EMP117,Mobile App,Reviewed database migration,2026-11-27,8,240
+TS0044,EMP124,Data Dashboard,Reviewed user feedback,2026-11-25,4,120
+TS0045,EMP121,Customer Portal,Fixed navigation issue,2026-12-04,10,200
+TS0046,EMP101,Website Revamp,Improved page loading performance,2026-12-08,6,180
+TS0047,EMP112,Data Dashboard,Prepared weekly progress notes,2026-11-25,5,120
+TS0048,EMP108,Website Revamp,Developed login page,2026-12-11,14,180
+TS0049,EMP101,Mobile App,Reviewed database migration,2026-11-28,13,240
+TS0050,EMP125,Data Dashboard,Tested report export,2026-11-23,8,120
+TS0051,EMP101,Data Dashboard,Prepared test cases,2026-12-11,4,120
+TS0052,EMP109,CRM Migration,Fixed navigation issue,2026-11-30,14,150
+TS0053,EMP115,Website Revamp,Designed dashboard wireframes,2026-12-05,6,180
+TS0054,EMP123,CRM Migration,Improved page loading performance,2026-12-13,3,150
+TS0055,EMP112,Mobile App,Fixed navigation issue,2026-12-10,14,240
+TS0056,EMP117,Customer Portal,Reviewed user feedback,2026-11-28,14,200
+TS0057,EMP111,Data Dashboard,Reviewed user feedback,2026-12-13,2,120
+TS0058,EMP116,Mobile App,Reviewed database migration,2026-12-06,3,240
+TS0059,EMP120,Data Dashboard,Fixed navigation issue,2026-12-09,2,120
+TS0060,EMP118,Customer Portal,Validated API response,2026-12-03,10,200
+TS0061,EMP116,Website Revamp,Designed dashboard wireframes,2026-11-30,8,180
+TS0062,EMP111,Data Dashboard,Reviewed database migration,2026-12-08,8,120
+TS0063,EMP117,Website Revamp,Reviewed database migration,2026-12-10,9,180
+TS0064,EMP111,Data Dashboard,Tested report export,2026-12-08,5,120
+TS0065,EMP109,Data Dashboard,Improved page loading performance,2026-11-22,13,120
+TS0066,EMP101,Website Revamp,Reviewed user feedback,2026-11-16,2,180
+TS0067,EMP118,Mobile App,Tested report export,2026-12-13,14,240
+TS0068,EMP114,Customer Portal,Prepared test cases,2026-11-16,5,200
+TS0069,EMP122,Data Dashboard,Reviewed user feedback,2026-12-04,13,120
+TS0070,EMP106,Customer Portal,Updated project documentation,2026-11-17,7,200
+TS0071,EMP116,Mobile App,Tested report export,2026-12-06,8,240
+TS0072,EMP117,Data Dashboard,Updated project documentation,2026-11-16,9,120
+TS0073,EMP110,Mobile App,Developed login page,2026-11-20,6,240
+TS0074,EMP117,Data Dashboard,Tested report export,2026-11-30,13,120
+TS0075,EMP124,Website Revamp,Prepared weekly progress notes,2026-11-18,13,180
+TS0076,EMP101,Data Dashboard,Requirements discussion and planning,2026-11-24,8,120
+TS0077,EMP106,Mobile App,Reviewed user feedback,2026-12-02,6,240
+TS0078,EMP112,CRM Migration,Tested report export,2026-11-22,5,150
+TS0079,EMP108,Data Dashboard,Reviewed database migration,2026-11-16,7,120
+TS0080,EMP107,CRM Migration,Developed login page,2026-12-12,13,150
+TS0081,EMP122,CRM Migration,Prepared weekly progress notes,2026-11-20,8,150
+TS0082,EMP117,Data Dashboard,Reviewed database migration,2026-12-03,13,120
+TS0083,EMP107,Customer Portal,Reviewed database migration,2026-12-03,3,200
+TS0084,EMP103,Website Revamp,Tested report export,2026-12-07,14,180
+TS0085,EMP121,CRM Migration,Improved page loading performance,2026-11-25,6,150
+TS0086,EMP111,Mobile App,Improved page loading performance,2026-12-02,3,240
+TS0087,EMP116,Mobile App,Prepared weekly progress notes,2026-12-06,2,240
+TS0088,EMP110,Customer Portal,Requirements discussion and planning,2026-11-22,7,200
+TS0089,EMP109,Website Revamp,Improved page loading performance,2026-11-23,2,180
+TS0090,EMP114,CRM Migration,Validated API response,2026-11-23,6,150
+TS0091,EMP118,CRM Migration,Validated API response,2026-11-18,13,150
+TS0092,EMP125,Customer Portal,Validated API response,2026-11-28,4,200
+TS0093,EMP106,CRM Migration,Prepared weekly progress notes,2026-11-26,14,150
+TS0094,EMP112,Website Revamp,Prepared test cases,2026-11-20,4,180
+TS0095,EMP116,Data Dashboard,Designed dashboard wireframes,2026-11-30,8,120
+TS0096,EMP113,Customer Portal,Prepared weekly progress notes,2026-11-19,2,200
+TS0097,EMP121,Customer Portal,Updated project documentation,2026-11-27,4,200
+TS0098,EMP108,Website Revamp,Prepared test cases,2026-12-12,7,180
+TS0099,EMP114,Data Dashboard,Developed login page,2026-11-17,4,120
+TS0100,EMP118,CRM Migration,Requirements discussion and planning,2026-11-17,4,150
+TS0101,EMP104,Customer Portal,Reviewed user feedback,2026-12-13,2,200
+TS0102,EMP105,Data Dashboard,Fixed navigation issue,2026-11-28,13,120
+TS0103,EMP120,Mobile App,Designed dashboard wireframes,2026-11-27,10,240
+TS0104,EMP109,Customer Portal,Fixed navigation issue,2026-11-24,3,200
+TS0105,EMP118,Mobile App,Prepared weekly progress notes,2026-12-03,2,240
+TS0106,EMP124,Website Revamp,Designed dashboard wireframes,2026-12-05,9,180
+TS0107,EMP124,Data Dashboard,Fixed navigation issue,2026-11-24,10,120
+TS0108,EMP125,Data Dashboard,Validated API response,2026-11-23,2,120
+TS0109,EMP102,Data Dashboard,Developed login page,2026-12-10,8,120
+TS0110,EMP111,Customer Portal,Prepared test cases,2026-12-13,4,200
+TS0111,EMP117,Customer Portal,Improved page loading performance,2026-11-24,6,200
+TS0112,EMP114,Data Dashboard,Reviewed user feedback,2026-11-21,10,120
+TS0113,EMP117,Data Dashboard,Validated API response,2026-12-01,8,120
+TS0114,EMP114,Data Dashboard,Developed login page,2026-11-27,5,120
+TS0115,EMP104,Mobile App,Reviewed user feedback,2026-11-19,3,240
+TS0116,EMP105,Customer Portal,Designed dashboard wireframes,2026-11-21,7,200
+TS0117,EMP117,Mobile App,Tested report export,2026-11-22,4,240
+TS0118,EMP125,Mobile App,Reviewed user feedback,2026-11-26,5,240
+TS0119,EMP105,Data Dashboard,Fixed navigation issue,2026-11-19,8,120
+TS0120,EMP105,CRM Migration,Improved page loading performance,2026-11-30,14,150
+TS0121,EMP123,CRM Migration,Tested report export,2026-11-27,3,150
+TS0122,EMP115,Data Dashboard,Developed login page,2026-11-30,7,120
+TS0123,EMP123,Data Dashboard,Developed login page,2026-12-02,14,120
+TS0124,EMP116,Customer Portal,Tested report export,2026-11-18,7,200
+TS0125,EMP110,Mobile App,Updated project documentation,2026-11-29,14,240
+TS0126,EMP115,Customer Portal,Reviewed user feedback,2026-12-11,5,200
+TS0127,EMP113,Mobile App,Validated API response,2026-11-21,3,240
+TS0128,EMP101,Mobile App,Prepared weekly progress notes,2026-11-22,9,240
+TS0129,EMP115,CRM Migration,Developed login page,2026-11-19,8,150
+TS0130,EMP125,CRM Migration,Reviewed database migration,2026-12-13,14,150
+TS0131,EMP102,CRM Migration,Fixed navigation issue,2026-11-26,10,150
+TS0132,EMP115,CRM Migration,Developed login page,2026-12-03,14,150
+TS0133,EMP118,Mobile App,Reviewed user feedback,2026-12-10,2,240
+TS0134,EMP109,Customer Portal,Reviewed database migration,2026-12-13,3,200
+TS0135,EMP125,Customer Portal,Validated API response,2026-11-24,4,200
+TS0136,EMP112,CRM Migration,Improved page loading performance,2026-12-03,10,150
+TS0137,EMP121,Website Revamp,Designed dashboard wireframes,2026-12-01,4,180
+TS0138,EMP111,Website Revamp,Developed login page,2026-11-19,14,180
+TS0139,EMP122,Data Dashboard,Fixed navigation issue,2026-11-23,10,120
+TS0140,EMP111,CRM Migration,Updated project documentation,2026-11-17,13,150
+TS0141,EMP109,Data Dashboard,Designed dashboard wireframes,2026-11-23,10,120
+TS0142,EMP119,Mobile App,Developed login page,2026-12-09,2,240
+TS0143,EMP115,CRM Migration,Improved page loading performance,2026-12-04,10,150
+TS0144,EMP121,Data Dashboard,Updated project documentation,2026-12-10,5,120
+TS0145,EMP122,CRM Migration,Developed login page,2026-12-07,14,150
+TS0146,EMP123,Customer Portal,Tested report export,2026-12-02,13,200
+TS0147,EMP118,Data Dashboard,Validated API response,2026-12-11,10,120
+TS0148,EMP104,CRM Migration,Reviewed user feedback,2026-11-26,3,150
+TS0149,EMP117,Customer Portal,Developed login page,2026-11-25,14,200
+TS0150,EMP102,Customer Portal,Updated project documentation,2026-11-17,10,200
+TS0151,EMP106,Customer Portal,Prepared test cases,2026-12-03,4,200
+TS0152,EMP103,CRM Migration,Prepared weekly progress notes,2026-12-10,10,150
+TS0153,EMP115,CRM Migration,Prepared weekly progress notes,2026-11-28,13,150
+TS0154,EMP103,Mobile App,Improved page loading performance,2026-11-16,6,240
+TS0155,EMP102,Mobile App,Prepared test cases,2026-12-07,7,240
+TS0156,EMP106,CRM Migration,Requirements discussion and planning,2026-12-09,8,150
+TS0157,EMP121,Website Revamp,Reviewed database migration,2026-12-05,7,180
+TS0158,EMP122,Mobile App,Validated API response,2026-11-16,8,240
+TS0159,EMP117,Customer Portal,Prepared test cases,2026-11-28,7,200
+TS0160,EMP121,Data Dashboard,Developed login page,2026-12-08,13,120
+TS0161,EMP110,Mobile App,Designed dashboard wireframes,2026-11-27,4,240
+TS0162,EMP111,Website Revamp,Fixed navigation issue,2026-11-29,5,180
+TS0163,EMP108,Website Revamp,Tested report export,2026-12-04,5,180
+TS0164,EMP123,Customer Portal,Tested report export,2026-11-22,10,200
+TS0165,EMP101,Customer Portal,Updated project documentation,2026-11-27,6,200
+TS0166,EMP124,Website Revamp,Tested report export,2026-12-02,4,180
+TS0167,EMP114,Customer Portal,Improved page loading performance,2026-11-24,13,200
+TS0168,EMP122,CRM Migration,Reviewed user feedback,2026-11-25,10,150
+TS0169,EMP114,Data Dashboard,Updated project documentation,2026-12-02,10,120
+TS0170,EMP114,Customer Portal,Designed dashboard wireframes,2026-11-22,14,200
+TS0171,EMP119,Website Revamp,Requirements discussion and planning,2026-11-29,14,180
+TS0172,EMP125,Mobile App,Improved page loading performance,2026-12-07,6,240
+TS0173,EMP118,Mobile App,Developed login page,2026-11-21,7,240
+TS0174,EMP106,Data Dashboard,Updated project documentation,2026-11-23,10,120
+TS0175,EMP109,Customer Portal,Updated project documentation,2026-11-17,10,200
+TS0176,EMP106,Website Revamp,Requirements discussion and planning,2026-12-13,10,180
+TS0177,EMP111,CRM Migration,Prepared weekly progress notes,2026-11-20,7,150
+TS0178,EMP115,Mobile App,Fixed navigation issue,2026-11-25,3,240
+TS0179,EMP112,Mobile App,Improved page loading performance,2026-11-29,6,240
+TS0180,EMP119,Website Revamp,Prepared weekly progress notes,2026-12-11,14,180
+TS0181,EMP123,Website Revamp,Tested report export,2026-11-21,2,180
+TS0182,EMP114,Website Revamp,Requirements discussion and planning,2026-12-04,9,180
+TS0183,EMP101,Customer Portal,Requirements discussion and planning,2026-12-10,14,200
+TS0184,EMP121,Customer Portal,Designed dashboard wireframes,2026-11-23,9,200
+TS0185,EMP102,Mobile App,Developed login page,2026-12-12,9,240
+TS0186,EMP117,CRM Migration,Fixed navigation issue,2026-12-04,3,150
+TS0187,EMP104,Mobile App,Reviewed user feedback,2026-12-08,13,240
+TS0188,EMP104,Data Dashboard,Prepared test cases,2026-11-23,4,120
+TS0189,EMP108,Website Revamp,Improved page loading performance,2026-11-20,13,180
+TS0190,EMP122,Mobile App,Reviewed database migration,2026-11-25,10,240
+TS0191,EMP102,Mobile App,Requirements discussion and planning,2026-12-06,14,240
+TS0192,EMP101,Data Dashboard,Tested report export,2026-11-21,14,120
+TS0193,EMP107,CRM Migration,Reviewed user feedback,2026-11-16,7,150
+TS0194,EMP118,CRM Migration,Prepared test cases,2026-11-27,14,150
+TS0195,EMP108,Data Dashboard,Designed dashboard wireframes,2026-11-18,8,120
+TS0196,EMP116,Website Revamp,Prepared test cases,2026-12-08,8,180
+TS0197,EMP115,Customer Portal,Requirements discussion and planning,2026-11-26,10,200
+TS0198,EMP122,Data Dashboard,Improved page loading performance,2026-11-17,13,120
+TS0199,EMP109,Customer Portal,Developed login page,2026-12-01,8,200
+TS0200,EMP120,Customer Portal,Prepared weekly progress notes,2026-12-10,3,200
+TS0201,EMP102,Website Revamp,Prepared weekly progress notes,2026-12-10,4,180
+TS0202,EMP125,Website Revamp,Requirements discussion and planning,2026-11-25,14,180
+TS0203,EMP104,Mobile App,Prepared test cases,2026-12-10,5,240
+TS0204,EMP112,Website Revamp,Validated API response,2026-12-13,4,180
+TS0205,EMP104,Website Revamp,Designed dashboard wireframes,2026-12-06,8,180
+TS0206,EMP101,Customer Portal,Tested report export,2026-12-03,10,200
+TS0207,EMP105,Data Dashboard,Validated API response,2026-12-13,5,120
+TS0208,EMP105,Data Dashboard,Designed dashboard wireframes,2026-12-01,6,120
+TS0209,EMP105,Customer Portal,Fixed navigation issue,2026-11-27,6,200
+TS0210,EMP124,Customer Portal,Tested report export,2026-12-13,7,200
+TS0211,EMP118,CRM Migration,Prepared weekly progress notes,2026-12-12,7,150
+TS0212,EMP114,Website Revamp,Updated project documentation,2026-11-26,7,180
+TS0213,EMP121,Customer Portal,Fixed navigation issue,2026-12-08,14,200
+TS0214,EMP118,Mobile App,Designed dashboard wireframes,2026-12-11,4,240
+TS0215,EMP102,Mobile App,Prepared weekly progress notes,2026-11-29,7,240
+TS0216,EMP112,Website Revamp,Developed login page,2026-12-03,3,180
+TS0217,EMP106,Data Dashboard,Fixed navigation issue,2026-12-11,14,120
+TS0218,EMP125,Mobile App,Prepared weekly progress notes,2026-12-09,14,240
+TS0219,EMP124,Mobile App,Tested report export,2026-11-21,8,240
+TS0220,EMP105,Website Revamp,Updated project documentation,2026-12-08,9,180

@@ -1,0 +1,58 @@
+
+PROMPT TITLE: Streamlit Timesheet Dashboard Development
+
+PROMPT TYPE:
+Role-based, contextual, structural and constraint-based prompting.
+
+ROLE:
+Act as an experienced Python developer specialising in Streamlit applications.
+
+CONTEXT:
+I am developing an AI-59 Project Timesheet Status Reporter using:
+- Python
+- Streamlit
+- Pandas
+- Groq API
+
+The application allows users to upload timesheet CSV files, calculate project hours, monitor budget utilisation and generate AI-assisted project summaries.
+
+TASK:
+Develop or improve a Streamlit dashboard that includes:
+
+1. CSV file upload.
+2. CSV preview and validation.
+3. Project-wise total hours calculation.
+4. Budget utilisation percentage calculation.
+5. GREEN, AMBER and RED project status classification.
+6. Detection of entries exceeding 12 hours per day.
+7. AI-generated project summaries using Groq.
+8. Weekly project status email generation.
+9. Downloadable email output.
+10. Charts and project summary tables.
+
+STATUS RULES:
+- GREEN: Below 80%.
+- AMBER: 80% to 100%, inclusive.
+- RED: Above 100%.
+- Zero budget: RED (zero budget).
+
+STRUCTURE:
+Provide:
+1. Complete Python code or clearly identified code changes.
+2. Explanation of the implementation.
+3. Required Python packages.
+4. Instructions for running the application.
+5. Suggested tests.
+
+CONSTRAINTS:
+- Use Streamlit for the user interface.
+- Use Pandas for calculations and data processing.
+- Use Groq for AI features.
+- Never hardcode API keys.
+- Read API keys from environment variables or Streamlit secrets.
+- Do not allow AI to determine or override project status.
+- Handle missing columns, empty files and API errors.
+- Do not expose confidential employee information unnecessarily.
+
+EXPECTED OUTPUT:
+Working, understandable and maintainable Streamlit application code.

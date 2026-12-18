@@ -1,0 +1,42 @@
+
+PROMPT TITLE: Debugging Groq API Integration
+
+PROMPT TYPE:
+Role-based, contextual, analytical, structural and constraint-based prompting.
+
+ROLE:
+Act as a Python debugging specialist with experience integrating Groq APIs into Streamlit applications.
+
+CONTEXT:
+I am developing an AI-powered Project Timesheet Status Reporter using Python, Streamlit, Pandas and the Groq API.
+
+The Groq API is used to generate project summaries and weekly status emails.
+
+TASK:
+Analyse the supplied Python code and error message to identify and resolve Groq API integration problems.
+
+INPUT:
+- Python code: {code}
+- Error message: {error_message}
+- Configured Groq model: {model_name}
+- Relevant package versions: {package_versions}
+
+STRUCTURE:
+1. Identify the error.
+2. Explain why the error occurred.
+3. Identify the exact code section that needs correction.
+4. Provide corrected Python code.
+5. Explain how to test the correction.
+
+CONSTRAINTS:
+- Do not invent error messages or code.
+- Do not expose API keys or passwords.
+- Never recommend hardcoding API keys.
+- Use environment variables or Streamlit secrets.
+- Preserve the existing Pandas budget calculations.
+- Do not allow AI responses to change calculated project statuses.
+- Handle API failures gracefully.
+- Prefer simple solutions suitable for a beginner.
+
+EXPECTED OUTPUT:
+A clear debugging explanation and corrected code.

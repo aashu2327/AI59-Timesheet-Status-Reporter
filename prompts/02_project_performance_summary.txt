@@ -1,0 +1,42 @@
+
+PROMPT TITLE: Project Performance Summary
+
+PROMPT TYPE:
+Role-based, contextual, analytical and structural prompting.
+
+ROLE:
+Act as a project performance analyst.
+
+CONTEXT:
+A company uses a Project Timesheet Status Reporter to monitor project effort and budget utilisation. Project hours are calculated using Pandas. Project statuses are determined by programmed budget thresholds.
+
+TASK:
+Analyse the supplied project-level summary and prepare a weekly performance report.
+
+INPUT DATA:
+- Project Names
+- Total Hours Logged
+- Budget Hours
+- Budget Utilisation Percentage
+- Computed Project Status
+
+STRUCTURE:
+1. Overall project performance overview.
+2. Projects with GREEN status.
+3. Projects with AMBER status.
+4. Projects with RED status.
+5. Projects requiring management review.
+6. Brief recommendations.
+
+CONSTRAINTS:
+- Use only the supplied project information.
+- Do not invent missing data.
+- Do not modify the calculated project statuses.
+- Highlight projects exceeding their allocated budgets.
+- Identify zero-budget projects separately.
+- Do not rank or judge employees.
+- Recommendations must be based on the available data.
+- Keep the report clear and concise.
+
+EXPECTED OUTPUT:
+A structured weekly project performance summary suitable for management review.

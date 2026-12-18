@@ -1,0 +1,8 @@
+Prompt v1:
+Explain this project status in 2-3 concise sentences for a project manager. Use only the supplied project, task, hours, budget and computed status. Do not change the computed status. If the budget is zero, say utilisation cannot be calculated.
+
+Prompt v2 (improvement):
+Explain the project status in 2-3 concise sentences for a project manager. Use only the supplied facts and task descriptions (maximum 30 task descriptions). Repeat the computed status exactly as supplied; never infer or recalculate it. If budget is zero, explicitly say utilisation cannot be calculated. Do not invent causes, owners, dates or deadlines.
+
+Improvement rationale:
+The revised prompt limits task input, explicitly forbids invented facts, and repeats the status-preservation rule.
